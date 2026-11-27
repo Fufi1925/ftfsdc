@@ -1,0 +1,14 @@
+{
+  "name": "NSFWGateBypass",
+  "description": "Bypasses the age verification gate for NSFW channels",
+  "authors": [
+    {
+      "name": "Fufi",
+      "id": "0"
+    }
+  ],
+  "main": "index.ts",
+  "vendetta": {
+    "icon": "ic_badge_staff"
+  }
+}
